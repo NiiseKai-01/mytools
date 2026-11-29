@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mytools"
+version = "0.1.0"
+description = "Printable Python functions for Computer Vision lab practicals"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [{ name = "NiiseKai-01" }]
+license = { text = "MIT" }
+
+[tool.setuptools]
+packages = ["mytools"]
