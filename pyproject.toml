@@ -1,15 +1,15 @@
 [build-system]
-requires = ["setuptools>=61.0", "wheel"]
+requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "mytools"
 version = "0.1.0"
-description = "Printable Python functions for Computer Vision lab practicals"
+description = "Printable Generative AI lab practical reference library"
 readme = "README.md"
-requires-python = ">=3.8"
-authors = [{ name = "NiiseKai-01" }]
-license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{name = "NiiseKai-01"}]
+license = {text = "Educational use"}
 
 [tool.setuptools]
 packages = ["mytools"]
