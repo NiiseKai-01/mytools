@@ -5,11 +5,8 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "mytools"
 version = "0.1.0"
-description = "Printable Generative AI lab practical reference library"
-readme = "README.md"
+description = "Printable practical reference functions for Quantum Computing for AI lab"
 requires-python = ">=3.9"
-authors = [{name = "NiiseKai-01"}]
-license = {text = "Educational use"}
 
 [tool.setuptools]
 packages = ["mytools"]
